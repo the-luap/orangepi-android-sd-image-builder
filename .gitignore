@@ -1,0 +1,28 @@
+# Firmware images / extracted blobs / generated disk images
+*.img
+*.raw
+*.bin
+*.fex
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.xz
+*.apk
+*.xapk
+
+# Generated outputs
+analysis/
+build/
+downloads/
+logs/
+tmp/
+.cache/
+__pycache__/
+*.pyc
+
+# Local/private config
+.env
+*.local
+.DS_Store
